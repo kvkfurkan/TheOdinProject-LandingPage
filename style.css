@@ -1,0 +1,62 @@
+body {
+  font-family: "Roboto", sans-serif;
+  margin: 0;
+}
+
+.header {
+  background-color: #1f2937;
+  padding: 16px 128px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #f9faf8;
+}
+
+.links {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  padding: 64px 128px;
+  background-color: #1f2937;
+  gap: 64px;
+}
+
+.hero-text{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.hero-main{
+  font-size: 48px;
+  color: #F9FAF8;
+  font-weight: 900;
+}
+
+.hero-body{
+  font-size: 18px;
+  color: #E5E7EB;
+}
+
+.hero-image {
+  width: 300px;
+  height: 150px;
+}
