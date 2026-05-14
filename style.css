@@ -102,7 +102,7 @@ ul {
     height: 100px;
     border-radius: 8px;
     border: #3882F6;
-    border-style:outset;
+    border-style:solid;
     margin-bottom: 8px;
 }
 
@@ -133,4 +133,34 @@ ul {
     justify-content: end;
     font-size: 20px;
     font-weight: 900;
+}
+
+.call-to-action{
+    background-color: #3882F6;
+    margin: 80px 100px;
+    border-radius: 8px;
+    padding: 35px 150px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+}
+
+.call-header{
+    color: #FFF;
+    font-size: 22px;
+}
+
+.call-body{
+    font-size: 16px;
+    margin-top: 4px;
+    color: #B5CAED;
+}
+
+.call-button{
+    background-color: #3882F6;
+    color: #FFF;
+    border-radius: 8px;
+    padding: 5px 20px;
+    border-color: #FFF;
+    border-style:solid;
 }
